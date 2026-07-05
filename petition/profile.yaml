@@ -1,0 +1,69 @@
+# Your EB-1A profile — fill in real details, then we'll map against the 10 criteria.
+# Template structure borrowed from the eb1a-petition reference repo; kept minimal.
+
+applicant:
+  name: TBD
+  nationality: India
+  current_category: EB-2
+  priority_date: 2021-08-01
+  i140_status: approved  # EB-2 I-140 approved
+  title: Senior Software Engineer
+  employer: Intuit Credit Karma
+  field: TBD   # pick ONE narrow field, e.g. "Production Data Engineering for ML Systems" — evidence should reinforce this framing throughout
+
+petition:
+  target_filing: TBD
+  attorney: null
+
+# The 10 EB-1A criteria (8 CFR 204.5(h)(3)) — need at least 3, but a strong petition
+# usually leans hard on 4-5 with real evidence. Mark which ones look plausible.
+criteria_candidates:
+  - key: awards                     # (i)   Lesser nationally/internationally recognized prizes
+    fit: unknown
+    notes: ""
+  - key: membership                 # (ii)  Membership in associations requiring outstanding achievement
+    fit: unknown
+    notes: ""
+  - key: published_material_about_you  # (iii) Published material about you in professional/major media
+    fit: unknown
+    notes: ""
+  - key: judging                    # (iv)  Judged the work of others
+    fit: none_yet
+    notes: "Need to find a reviewer/judge opportunity (conference PC, hackathon, review panel)"
+  - key: original_contributions     # (v)   Original contributions of major significance
+    fit: raw_material_exists
+    notes: "Batch pipelines processing PB/TB of data for ML model scoring at Credit Karma. Have: other teams depend on it, a before/after metric, internal recognition. Not yet written up as evidence — see gaps."
+  - key: scholarly_articles         # (vi)  Authorship of scholarly articles
+    fit: none_yet
+    notes: "Possible path: case study on a tooling vendor's official site (e.g. Databricks/Spark/Airflow/GCP) if pipeline work is novel enough"
+  - key: artistic_exhibitions       # (vii) Display of work at exhibitions/showcases — rarely applies to tech
+    fit: not_applicable
+    notes: ""
+  - key: leading_critical_role      # (viii) Leading or critical role for distinguished organizations
+    fit: none_yet
+    notes: "Not currently a people manager. Check if de facto technical owner of a critical system counts; check IC leadership track (Staff/Principal) at Credit Karma"
+  - key: high_salary                # (ix)  High salary relative to others in the field
+    fit: plausible
+    notes: "$250K base + stock, Senior SWE, fintech. Needs a benchmark writeup (levels.fyi, H1B disclosure data, BLS percentiles) for title/field/region"
+  - key: commercial_success         # (x)   Commercial success in performing arts — rarely applies to tech
+    fit: not_applicable
+    notes: ""
+
+background:
+  education: TBD
+  employment_history: []   # list roles with dates, company, title (include prior data engineer role)
+  patents: []
+  publications: []
+  speaking: []
+  judging: []
+  memberships: []
+  salary_by_year: {}
+  press_coverage: []
+
+gaps:
+  - Fill in all TBD fields above
+  - Get exact metric/numbers for the pipeline work (don't estimate from memory)
+  - Get written confirmation from a consuming team's lead that they depend on the pipeline
+  - Pull the exact text of any internal recognition (review, award, exec shoutout) with date
+  - Find and apply to a judging/reviewing opportunity
+  - Decide on the one narrow "field" framing

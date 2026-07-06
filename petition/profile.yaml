@@ -9,7 +9,7 @@ applicant:
   i140_status: approved  # EB-2 I-140 approved
   title: Senior Software Engineer
   employer: Intuit Credit Karma
-  field: TBD   # pick ONE narrow field, e.g. "Production Data Engineering for ML Systems" — evidence should reinforce this framing throughout
+  field: "Large-Scale Data Pipeline Engineering for ML Systems"  # every other criterion should reinforce this framing
 
 petition:
   target_filing: TBD
@@ -22,8 +22,8 @@ criteria_candidates:
     fit: unknown
     notes: ""
   - key: membership                 # (ii)  Membership in associations requiring outstanding achievement
-    fit: unknown
-    notes: ""
+    fit: weak_risky
+    notes: "BCS Fellow (FBCS) researched as ACM-Senior alternative (no 5yr clock). BUT verified against actual AAO case law (AAO decision JAN292025_01B2203, uscis.gov): USCIS did NOT clearly accept BCS Fellow as sufficient — found the title alone doesn't prove 'sustained acclaim at top of field,' and a recently-granted fellowship (~1.5yr old) was too new to show sustained recognition over time. That petitioner lost on totality of evidence despite other criteria met. BCS Fellow is a foreign (UK) association — likely needs extra documentation (bylaws, judging panel composition) since US adjudicators are less familiar with it, adding RFE risk. VERDICT: do not build this criterion around BCS Fellow alone; treat as weak supporting evidence at best. Not worth rushing the Oct 1 2026 cheap-route deadline. ACM Senior (2031) or ACM/IEEE Fellow remain the stronger-precedent options if timeline allows; otherwise this criterion may just not be winnable and petition should lean on the other 3-4."
   - key: published_material_about_you  # (iii) Published material about you in professional/major media
     fit: unknown
     notes: ""
@@ -65,5 +65,4 @@ gaps:
   - Get exact metric/numbers for the pipeline work (don't estimate from memory)
   - Get written confirmation from a consuming team's lead that they depend on the pipeline
   - Pull the exact text of any internal recognition (review, award, exec shoutout) with date
-  - Find and apply to a judging/reviewing opportunity
-  - Decide on the one narrow "field" framing
+  - Find and apply to a judging/reviewing opportunity (target: data engineering / ML infra / big data conferences)
